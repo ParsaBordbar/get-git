@@ -1,4 +1,5 @@
 import SeriesTile from "../components/SeriesTile";
+import LanguageToggle from "../components/LanguageToggle";
 import { seriesFor, seriesEntry } from "../data/series";
 import { useProgress } from "../lib/progress";
 import { asset } from "../lib/asset";
@@ -41,6 +42,7 @@ function Git() {
             >
               {t("home.sourceGithub")}
             </a>
+            <LanguageToggle className="hidden md:inline-flex" />
           </div>
           {count > 0 && (
             <p className="mt-5 font-medium text-slate-900/70">

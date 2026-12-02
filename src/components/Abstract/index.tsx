@@ -1,5 +1,6 @@
 import { motion, useScroll } from "motion/react";
 import { useLang, localizedPath } from "../../i18n/lang";
+import LanguageToggle from "../LanguageToggle";
 
 type AbstractProps = {
   count: number;
@@ -60,6 +61,11 @@ const Abstract = ({ count, isRTL = false }: AbstractProps) => {
         </svg>
         <span>{t("abstract.home")}</span>
       </a>
+
+      <LanguageToggle
+        className={`fixed top-38 z-40 hidden w-40 items-center justify-center md:flex
+          ${isRTL ? "right-6 lg:right-10" : "left-6 lg:left-10"}`}
+      />
     </>
   );
 };

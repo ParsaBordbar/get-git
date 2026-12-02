@@ -24,7 +24,7 @@ function SideNav({
         aria-label="Previous"
         className={`${arrowBase} ${prevSide} ${navigation?.prev ? "" : arrowDisabled}`}
       >
-        {isRTL ? ">" : "<"}
+        {"<"}
       </a>
 
       <a
@@ -32,7 +32,7 @@ function SideNav({
         aria-label="Next"
         className={`${arrowBase} ${nextSide} ${navigation?.next ? "" : arrowDisabled}`}
       >
-        {isRTL ? "<" : ">"}
+        {">"}
       </a>
     </>
   );

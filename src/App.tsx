@@ -14,7 +14,7 @@ function App() {
             <Route key={index} path={path} element={<Component />} />
           ))}
         </Routes>
-        <LanguageToggle />
+        <LanguageToggle className="fixed bottom-5 end-5 z-50 md:hidden" />
       </LanguageProvider>
     </Router>
   );

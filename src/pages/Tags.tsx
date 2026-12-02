@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
 import Card from "../components/Card";
+import LanguageToggle from "../components/LanguageToggle";
 import { allTags, cardsTagged, tagHref } from "../data/cards";
 import { useLang, localizedPath } from "../i18n/lang";
 
@@ -16,6 +17,7 @@ function TagIndex() {
       <p className="mt-3 max-w-xl text-lg font-medium text-slate-900/80">
         {t("tags.intro")}
       </p>
+      <LanguageToggle className="mt-5 hidden md:inline-flex" />
       <ul className="mt-8 flex flex-wrap gap-3">
         {tags.map((tag) => (
           <li key={tag.text}>
